@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\HP\\Desktop\\Presidio\\Genspark\\C#\\Day4\\WordGame-Assignment\\WordGame-Assignment.csproj": {}
+    "C:\\Users\\HP\\Desktop\\Presidio\\Genspark\\C#\\Day8\\WordGame-Assignment\\WordGame-Assignment.csproj": {}
   },
   "projects": {
-    "C:\\Users\\HP\\Desktop\\Presidio\\Genspark\\C#\\Day4\\WordGame-Assignment\\WordGame-Assignment.csproj": {
+    "C:\\Users\\HP\\Desktop\\Presidio\\Genspark\\C#\\Day8\\WordGame-Assignment\\WordGame-Assignment.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\HP\\Desktop\\Presidio\\Genspark\\C#\\Day4\\WordGame-Assignment\\WordGame-Assignment.csproj",
+        "projectUniqueName": "C:\\Users\\HP\\Desktop\\Presidio\\Genspark\\C#\\Day8\\WordGame-Assignment\\WordGame-Assignment.csproj",
         "projectName": "WordGame-Assignment",
-        "projectPath": "C:\\Users\\HP\\Desktop\\Presidio\\Genspark\\C#\\Day4\\WordGame-Assignment\\WordGame-Assignment.csproj",
+        "projectPath": "C:\\Users\\HP\\Desktop\\Presidio\\Genspark\\C#\\Day8\\WordGame-Assignment\\WordGame-Assignment.csproj",
         "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\HP\\Desktop\\Presidio\\Genspark\\C#\\Day4\\WordGame-Assignment\\obj\\",
+        "outputPath": "C:\\Users\\HP\\Desktop\\Presidio\\Genspark\\C#\\Day8\\WordGame-Assignment\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\HP\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -42,6 +42,12 @@
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
+          "dependencies": {
+            "Npgsql": {
+              "target": "Package",
+              "version": "[10.0.2, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",

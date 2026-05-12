@@ -25,7 +25,7 @@ namespace WordGame.Services
         {
             SecretWord = provider.GetRandomWord(),
             AttemptsLeft = 6,
-            PreviousGuesses = new List<string>() // ✅ FIX
+            PreviousGuesses = new List<string>() 
         };
     }
 
@@ -42,7 +42,7 @@ namespace WordGame.Services
         {
             Guess = input,
             Feedback = feedback,
-            IsCorrect = input.Equals(state.SecretWord, StringComparison.OrdinalIgnoreCase) // ✅ FIX
+            IsCorrect = input.Equals(state.SecretWord, StringComparison.OrdinalIgnoreCase) 
         };
     }
 

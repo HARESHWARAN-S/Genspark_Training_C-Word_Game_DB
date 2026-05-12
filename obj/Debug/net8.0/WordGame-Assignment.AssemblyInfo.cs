@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WordGame-Assignment")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2801a0b12cdfe2faebf15a3746a84711552cee12")]
 [assembly: System.Reflection.AssemblyProductAttribute("WordGame-Assignment")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WordGame-Assignment")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

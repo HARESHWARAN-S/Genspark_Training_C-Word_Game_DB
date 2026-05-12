@@ -8,6 +8,7 @@ namespace WordGame.Services
 {
 class WordProvider
 {
+    //predefined set of words which will be the hidden word
     private string[] Words = new string[]
     {
         "apple","brave","chair","dream","eagle","flame","grape","house","input","joker",

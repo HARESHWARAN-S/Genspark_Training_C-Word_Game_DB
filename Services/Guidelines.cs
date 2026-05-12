@@ -4,7 +4,8 @@ using System.Linq;
 using System.Threading.Tasks;
 using System.Text;
 using WordGame;
-namespace WordGame.Utilities
+
+namespace WordGame.Services
 {
 public class Guidelines
 {

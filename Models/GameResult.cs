@@ -9,7 +9,7 @@ namespace WordGame.Models
 public class GuessResult
 {
     public string Guess { get; set; }
-    public string Feedback { get; set; } // G/Y/X
+    public string Feedback { get; set; } 
     public bool IsCorrect { get; set; }
 }
 }
